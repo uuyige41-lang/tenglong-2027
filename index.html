@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="腾龙娱乐，专业娱乐平台，专注内容体验、创新与客户服务。">
+<title>腾龙娱乐 - 专业娱乐平台</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  background: #0b1020;
+  color: #fff;
+  line-height: 1.8;
+}
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  background:
+    radial-gradient(circle at top, #80652b, transparent 55%),
+    linear-gradient(135deg, #111827, #090d18);
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.subtitle {
+  color: #e7c875;
+  letter-spacing: 5px;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  color: #f5df9b;
+  margin: 20px 0;
+}
+
+.hero p {
+  font-size: 19px;
+  color: #ddd3b5;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  margin: 8px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: 1px solid #e7c875;
+  color: #f5df9b;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg,#f0d98f,#b88b38);
+  color: #17130a;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+section {
+  margin-bottom: 65px;
+}
+
+.section-title {
+  text-align: center;
+  color: #e7c875;
+  font-size: 30px;
+  margin-bottom: 30px;
+  letter-spacing: 3px;
+}
+
+.about {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+  color: #c6cbd6;
+  font-size: 17px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.card {
+  padding: 30px 24px;
+  background: linear-gradient(145deg,#202b43,#111827);
+  border: 1px solid #b88b3855;
+  border-radius: 10px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #e7c875;
+}
+
+.card h3 {
+  color: #f1d991;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.card p {
+  color: #c6cbd6;
+}
+
+.business {
+  max-width: 850px;
+  margin: auto;
+  padding: 30px;
+  background: #151d30;
+  border: 1px solid #b88b3855;
+  border-radius: 10px;
+}
+
+.business ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  padding-left: 25px;
+  color: #e6e0d1;
+}
+
+.business li::marker {
+  color: #e7c875;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  background: #070b14;
+  border-top: 1px solid #b88b3844;
+  color: #e7c875;
+}
+
+footer small {
+  display: block;
+  color: #999;
+  margin-top: 8px;
+}
+
+@media(max-width:700px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .business ul {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 450px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="subtitle">专业 · 安全 · 创新</div>
+
+    <h1>腾龙娱乐欢迎你</h1>
+
+    <p>专业娱乐平台 · 安全稳定 · 全天候服务</p>
+
+    <div class="buttons">
+      <a href="#about" class="btn primary">立即了解</a>
+      <a href="#contact" class="btn">联系我们</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about">
+  <h2 class="section-title">关于我们</h2>
+
+  <p class="about">
+    腾龙娱乐是一家以娱乐内容与用户体验为核心的综合型娱乐公司，
+    业务涵盖线上娱乐平台运营、游戏内容研发、品牌推广与客户服务。
+    我们以“专业、安全、创新”为运营理念，
+    为全球用户提供稳定、流畅、多元的娱乐体验。
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">核心优势</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>内容多元</h3>
+      <p>
+        持续投入产品研发与玩法创新，
+        覆盖多种娱乐品类，满足不同用户偏好。
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>安全可靠</h3>
+      <p>
+        多层次安全架构与实时风控体系，
+        保障用户数据与交易安全。
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>服务全天候</h3>
+      <p>
+        多语种客服团队在线响应，
+        快速处理每一位用户的需求。
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">业务板块</h2>
+
+  <div class="business">
+    <ul>
+      <li>线上娱乐平台运营</li>
+      <li>游戏内容研发</li>
+      <li>品牌推广与用户增长</li>
+      <li>客户服务与技术支持</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">联系我们</h2>
+  <p style="text-align:center;color:#c6cbd6">
+    欢迎通过官方渠道了解品牌与服务信息。
+  </p>
+</section>
+
+</main>
+
+<footer>
+  腾龙娱乐 · 专业 · 安全 · 创新
+  <small>© 2026 腾龙娱乐 版权所有</small>
+</footer>
+
+</body>
+</html>
